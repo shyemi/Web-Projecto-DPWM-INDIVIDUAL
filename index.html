@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="zZipzz – Tienda online de memorias USB Kingston 3.0 hasta 256GB. Velocidad, estilo y garantía." />
+  <title>zZipzz | Memorias USB Kingston 3.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fondo animado -->
+  <div class="bg-orbs">
+    <span class="orb orb1"></span>
+    <span class="orb orb2"></span>
+    <span class="orb orb3"></span>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar glass" id="navbar">
+    <a href="#" class="logo">z<span>Z</span>ipzz</a>
+    <ul class="nav-links">
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#features">¿Por qué Kingston?</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <button class="cart-btn" id="cartBtn" aria-label="Carrito">
+      🛒 <span id="cartCount">0</span>
+    </button>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero" id="hero">
+    <div class="hero-text">
+      <p class="badge">USB 3.0 · Hasta 256 GB</p>
+      <h1>Velocidad que <span class="glow">sientes</span></h1>
+      <p class="sub">Memorias Kingston DataTraveler. Rápidas, confiables y con garantía de por vida.</p>
+      <a href="#productos" class="btn-primary">Ver productos</a>
+    </div>
+    <div class="hero-img">
+      <img src="img/usb_256gb.png" alt="Kingston DataTraveler 256GB USB 3.0" class="float-img" />
+    </div>
+  </header>
+
+  <!-- Productos -->
+  <section class="section" id="productos">
+    <h2 class="section-title">Nuestros Modelos</h2>
+    <p class="section-sub">Todos con tecnología USB 3.0 y garantía de por vida</p>
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <h2 class="section-title">¿Por qué elegir Kingston?</h2>
+    <div class="features-grid">
+      <div class="feat-card glass">
+        <span class="feat-icon">⚡</span>
+        <h3>Alta Velocidad</h3>
+        <p>Transferencia USB 3.0 hasta 200MB/s. Olvídate de esperar.</p>
+      </div>
+      <div class="feat-card glass">
+        <span class="feat-icon">🔒</span>
+        <h3>Durabilidad</h3>
+        <p>Carcasa resistente y conector reforzado para uso diario.</p>
+      </div>
+      <div class="feat-card glass">
+        <span class="feat-icon">🌍</span>
+        <h3>Garantía Global</h3>
+        <p>Garantía de por vida respaldada por Kingston Technology.</p>
+      </div>
+      <div class="feat-card glass">
+        <span class="feat-icon">💾</span>
+        <h3>Hasta 256 GB</h3>
+        <p>Lleva tus archivos, proyectos y backups a donde quieras.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="section" id="contacto">
+    <h2 class="section-title">Contáctanos</h2>
+    <form class="contact-form glass" id="contactForm">
+      <input type="text" id="nombre" placeholder="Tu nombre" required />
+      <input type="email" id="email" placeholder="Tu correo" required />
+      <textarea id="mensaje" placeholder="Tu mensaje" rows="4" required></textarea>
+      <button type="submit" class="btn-primary">Enviar mensaje</button>
+    </form>
+    <p class="form-msg" id="formMsg"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer glass">
+    <p>© 2026 <strong>zZipzz</strong> · Tienda de memorias USB Kingston · Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Modal carrito -->
+  <div class="modal-overlay" id="cartModal">
+    <div class="modal glass">
+      <button class="close-btn" id="closeCart">✕</button>
+      <h2>Tu carrito</h2>
+      <div id="cartItems"></div>
+      <p class="total" id="cartTotal"></p>
+      <button class="btn-primary" id="checkoutBtn">Comprar ahora</button>
+    </div>
+  </div>
+
+  <script src="web.js"></script>
+</body>
+</html>
